@@ -1,2 +1,4 @@
-beautifulsoup4==4.7.1
-requests==2.21.0
+beautifulsoup4>=4.12,<5
+markdown-it-py[linkify]>=3.0,<5
+Pygments>=2.15,<3
+requests>=2.28,<3

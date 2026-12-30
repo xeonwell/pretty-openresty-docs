@@ -1,2 +1,5 @@
 OpenResty.docset
 favicon.ico
+.build/
+backups/
+__pycache__/
